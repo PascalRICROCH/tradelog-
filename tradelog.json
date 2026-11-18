@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-13T11:43:38.471Z",
+  "updatedAt": "2026-11-18T18:46:27.787Z",
   "import": {
     "account": "8448245",
     "period": [
-      "05 Nov 2026",
-      "13 Nov 2026"
+      "18 Oct 2026",
+      "18 Nov 2026"
     ],
-    "created": "13/11/2026 12:42",
-    "balance": 998681.54,
-    "at": "2026-11-13T11:42:45.990Z",
+    "created": "18/11/2026 19:45",
+    "balance": 1000305.58,
+    "at": "2026-11-18T18:45:31.416Z",
     "ops": [
       {
         "day": "2026-06-10",
@@ -4859,7 +4859,7 @@
       "amount": "44.00",
       "symbols": "EURUSD",
       "notes": "Ufunded · 2 trades (2 gagnants, 0 perdant)",
-      "savedAt": "2026-11-04T22:57:28.000Z",
+      "savedAt": "2026-11-18T18:45:31.416Z",
       "source": "ufunded",
       "trades": [
         {
@@ -4889,8 +4889,8 @@
       "amount": "1258.00",
       "symbols": "XAUUSD",
       "notes": "Ufunded · 3 trades (3 gagnants, 0 perdant)",
-      "savedAt": "2026-11-04T22:57:28.000Z",
-      "source": "ufunded+kta",
+      "savedAt": "2026-11-18T18:45:31.416Z",
+      "source": "ufunded",
       "trades": [
         {
           "sym": "XAUUSD",
@@ -4935,8 +4935,8 @@
       "amount": "2955.72",
       "symbols": "XAUUSD, GER40",
       "notes": "Ufunded · 11 trades (9 gagnants, 2 perdants)",
-      "savedAt": "2026-11-04T22:57:28.000Z",
-      "source": "ufunded+kta",
+      "savedAt": "2026-11-18T18:45:31.416Z",
+      "source": "ufunded",
       "trades": [
         {
           "sym": "XAUUSD",
@@ -5071,8 +5071,8 @@
       "amount": "3640.00",
       "symbols": "XAUUSD",
       "notes": "Ufunded · 7 trades (3 gagnants, 4 perdants)",
-      "savedAt": "2026-11-04T22:57:28.000Z",
-      "source": "ufunded+kta",
+      "savedAt": "2026-11-18T18:45:31.416Z",
+      "source": "ufunded",
       "trades": [
         {
           "sym": "XAUUSD",
@@ -5165,8 +5165,8 @@
       "amount": "2455.48",
       "symbols": "XAUUSD",
       "notes": "Ufunded · 4 trades (4 gagnants, 0 perdant)",
-      "savedAt": "2026-11-04T22:57:28.000Z",
-      "source": "ufunded+kta",
+      "savedAt": "2026-11-18T18:45:31.416Z",
+      "source": "ufunded",
       "trades": [
         {
           "sym": "XAUUSD",
@@ -5223,8 +5223,8 @@
       "amount": "3048.00",
       "symbols": "XAUUSD",
       "notes": "Ufunded · 3 trades (3 gagnants, 0 perdant)",
-      "savedAt": "2026-11-04T22:57:28.000Z",
-      "source": "ufunded+kta",
+      "savedAt": "2026-11-18T18:45:31.416Z",
+      "source": "ufunded",
       "trades": [
         {
           "sym": "XAUUSD",
@@ -5269,8 +5269,8 @@
       "amount": "462.23",
       "symbols": "XAUUSD",
       "notes": "Ufunded · 27 trades (18 gagnants, 9 perdants)",
-      "savedAt": "2026-11-04T22:57:28.000Z",
-      "source": "ufunded+kta",
+      "savedAt": "2026-11-18T18:45:31.416Z",
+      "source": "ufunded",
       "trades": [
         {
           "sym": "XAUUSD",
@@ -5603,8 +5603,8 @@
       "amount": "2070.50",
       "symbols": "XAGUSD, XAUUSD",
       "notes": "Ufunded · 18 trades (13 gagnants, 5 perdants)",
-      "savedAt": "2026-11-04T22:57:28.000Z",
-      "source": "ufunded+kta",
+      "savedAt": "2026-11-18T18:45:31.416Z",
+      "source": "ufunded",
       "trades": [
         {
           "sym": "XAUUSD",
@@ -5823,8 +5823,8 @@
       "amount": "112.00",
       "symbols": "XAUUSD",
       "notes": "Ufunded · 9 trades (4 gagnants, 4 perdants)",
-      "savedAt": "2026-11-04T22:57:28.000Z",
-      "source": "ufunded+kta",
+      "savedAt": "2026-11-18T18:45:31.416Z",
+      "source": "ufunded",
       "trades": [
         {
           "sym": "XAUUSD",
@@ -5941,7 +5941,7 @@
       "amount": "2970.49",
       "symbols": "XAUUSD, GER40",
       "notes": "Ufunded · 15 trades (8 gagnants, 7 perdants)",
-      "savedAt": "2026-11-09T14:09:36.368Z",
+      "savedAt": "2026-11-18T18:45:31.416Z",
       "source": "ufunded",
       "trades": [
         {
@@ -6109,7 +6109,7 @@
       "amount": "1556.81",
       "symbols": "XAUUSD, GER40",
       "notes": "Ufunded · 32 trades (12 gagnants, 20 perdants)",
-      "savedAt": "2026-11-10T08:58:13.014Z",
+      "savedAt": "2026-11-18T18:45:31.416Z",
       "source": "ufunded",
       "trades": [
         {
@@ -6477,7 +6477,7 @@
       "amount": "16464.97",
       "symbols": "XAUUSD",
       "notes": "Ufunded · 7 trades (1 gagnant, 6 perdants)",
-      "savedAt": "2026-11-10T08:58:13.014Z",
+      "savedAt": "2026-11-18T18:45:31.416Z",
       "source": "ufunded",
       "trades": [
         {
@@ -6830,7 +6830,7 @@
       "amount": "4403.04",
       "symbols": "XAUUSD, GER40",
       "notes": "Ufunded · 18 trades (8 gagnants, 10 perdants)",
-      "savedAt": "2026-11-13T11:42:45.990Z",
+      "savedAt": "2026-11-18T18:45:31.416Z",
       "source": "ufunded",
       "trades": [
         {
@@ -7020,7 +7020,7 @@
       "amount": "1637.95",
       "symbols": "XAUUSD",
       "notes": "Ufunded · 15 trades (10 gagnants, 4 perdants)",
-      "savedAt": "2026-11-13T11:42:45.990Z",
+      "savedAt": "2026-11-18T18:45:31.416Z",
       "source": "ufunded",
       "trades": [
         {
@@ -7180,7 +7180,7 @@
       "amount": "776.48",
       "symbols": "XAUUSD",
       "notes": "Ufunded · 6 trades (5 gagnants, 1 perdant)",
-      "savedAt": "2026-11-10T08:58:13.014Z",
+      "savedAt": "2026-11-18T18:45:31.416Z",
       "source": "ufunded",
       "trades": [
         {
@@ -7250,7 +7250,7 @@
       "amount": "285.70",
       "symbols": "XAUUSD",
       "notes": "Ufunded · 8 trades (6 gagnants, 2 perdants)",
-      "savedAt": "2026-11-13T11:42:45.990Z",
+      "savedAt": "2026-11-18T18:45:31.416Z",
       "source": "ufunded",
       "trades": [
         {
@@ -7337,10 +7337,10 @@
     },
     "2026-11-13": {
       "result": "win",
-      "amount": "835.69",
-      "symbols": "GER40, XAUUSD",
-      "notes": "Ufunded · 7 trades (7 gagnants, 0 perdant)",
-      "savedAt": "2026-11-13T11:42:45.990Z",
+      "amount": "866.89",
+      "symbols": "XAUUSD, GER40",
+      "notes": "Ufunded · 11 trades (11 gagnants, 0 perdant)",
+      "savedAt": "2026-11-18T18:45:31.416Z",
       "source": "ufunded",
       "trades": [
         {
@@ -7412,6 +7412,46 @@
           "tOut": "2026-11-13 11:10:04",
           "pOut": 26789.62,
           "pnl": 100.47
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 0.3,
+          "tIn": "2026-11-13 15:34:17",
+          "pIn": 3892.42,
+          "tOut": "2026-11-13 15:34:44",
+          "pOut": 3892.24,
+          "pnl": 5.4
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 0.3,
+          "tIn": "2026-11-13 15:38:20",
+          "pIn": 3893.35,
+          "tOut": "2026-11-13 15:38:50",
+          "pOut": 3893.16,
+          "pnl": 5.7
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 0.3,
+          "tIn": "2026-11-13 15:50:04",
+          "pIn": 3897.3,
+          "tOut": "2026-11-13 15:52:08",
+          "pOut": 3897.04,
+          "pnl": 7.8
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Achat",
+          "lots": 0.3,
+          "tIn": "2026-11-13 16:39:09",
+          "pIn": 3876.06,
+          "tOut": "2026-11-13 16:39:45",
+          "pOut": 3876.47,
+          "pnl": 12.3
         }
       ]
     },
@@ -7420,7 +7460,7 @@
       "amount": "34.32",
       "symbols": "XAUUSD",
       "notes": "Ufunded · 11 trades (5 gagnants, 6 perdants)",
-      "savedAt": "2026-11-13T11:42:45.990Z",
+      "savedAt": "2026-11-18T18:45:31.416Z",
       "source": "ufunded",
       "trades": [
         {
@@ -7540,7 +7580,7 @@
       "amount": "1573.88",
       "symbols": "XAUUSD",
       "notes": "Ufunded · 16 trades (6 gagnants, 10 perdants)",
-      "savedAt": "2026-11-13T11:42:45.990Z",
+      "savedAt": "2026-11-18T18:45:31.416Z",
       "source": "ufunded",
       "trades": [
         {
@@ -7702,6 +7742,526 @@
           "tOut": "2026-11-11 18:49:53",
           "pOut": 3999.24,
           "pnl": -23.4
+        }
+      ]
+    },
+    "2026-11-17": {
+      "result": "win",
+      "amount": "144.08",
+      "symbols": "XAUUSD, GER40",
+      "notes": "Ufunded · 19 trades (14 gagnants, 5 perdants)",
+      "savedAt": "2026-11-18T18:45:31.416Z",
+      "source": "ufunded",
+      "trades": [
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 1.11,
+          "tIn": "2026-11-17 01:09:32",
+          "pIn": 3859.67,
+          "tOut": "2026-11-17 01:17:42",
+          "pOut": 3858.23,
+          "pnl": 159.84
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 1.11,
+          "tIn": "2026-11-17 09:50:20",
+          "pIn": 3871.39,
+          "tOut": "2026-11-17 09:57:26",
+          "pOut": 3869.69,
+          "pnl": 188.7
+        },
+        {
+          "sym": "GER40",
+          "dir": "Vente",
+          "lots": 29.7,
+          "tIn": "2026-11-17 10:06:28",
+          "pIn": 26358.3,
+          "tOut": "2026-11-17 10:07:22",
+          "pOut": 26368.8,
+          "pnl": -343.08
+        },
+        {
+          "sym": "GER40",
+          "dir": "Vente",
+          "lots": 90.8,
+          "tIn": "2026-11-17 10:08:16",
+          "pIn": 26371.8,
+          "tOut": "2026-11-17 10:09:20",
+          "pOut": 26381.8,
+          "pnl": -998.76
+        },
+        {
+          "sym": "GER40",
+          "dir": "Vente",
+          "lots": 90.8,
+          "tIn": "2026-11-17 10:10:03",
+          "pIn": 26375.3,
+          "tOut": "2026-11-17 10:11:06",
+          "pOut": 26364.3,
+          "pnl": 1098.7
+        },
+        {
+          "sym": "GER40",
+          "dir": "Achat",
+          "lots": 90.8,
+          "tIn": "2026-11-17 10:26:27",
+          "pIn": 26318.3,
+          "tOut": "2026-11-17 10:26:51",
+          "pOut": 26320.4,
+          "pnl": 209.78
+        },
+        {
+          "sym": "GER40",
+          "dir": "Vente",
+          "lots": 90.8,
+          "tIn": "2026-11-17 11:22:42",
+          "pIn": 26359.3,
+          "tOut": "2026-11-17 11:23:06",
+          "pOut": 26355.8,
+          "pnl": 349.23
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Achat",
+          "lots": 1.11,
+          "tIn": "2026-11-17 11:30:26",
+          "pIn": 3857.96,
+          "tOut": "2026-11-17 11:39:35",
+          "pOut": 3858.93,
+          "pnl": 107.67
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Achat",
+          "lots": 2,
+          "tIn": "2026-11-17 15:15:15",
+          "pIn": 3858.86,
+          "tOut": "2026-11-17 15:15:20",
+          "pOut": 3859.44,
+          "pnl": 116
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 2,
+          "tIn": "2026-11-17 15:15:30",
+          "pIn": 3859.4,
+          "tOut": "2026-11-17 15:17:09",
+          "pOut": 3859.02,
+          "pnl": 76
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 2,
+          "tIn": "2026-11-17 15:17:38",
+          "pIn": 3858.94,
+          "tOut": "2026-11-17 15:22:06",
+          "pOut": 3864.4,
+          "pnl": -1092
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 2,
+          "tIn": "2026-11-17 15:22:25",
+          "pIn": 3862.98,
+          "tOut": "2026-11-17 15:25:15",
+          "pOut": 3862.64,
+          "pnl": 68
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 2,
+          "tIn": "2026-11-17 15:26:02",
+          "pIn": 3863.56,
+          "tOut": "2026-11-17 15:30:17",
+          "pOut": 3863.52,
+          "pnl": 8
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 2,
+          "tIn": "2026-11-17 15:31:09",
+          "pIn": 3861.71,
+          "tOut": "2026-11-17 15:33:38",
+          "pOut": 3867.26,
+          "pnl": -1110
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 2,
+          "tIn": "2026-11-17 15:34:09",
+          "pIn": 3867.74,
+          "tOut": "2026-11-17 15:35:55",
+          "pOut": 3867.44,
+          "pnl": 60
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 2,
+          "tIn": "2026-11-17 15:36:30",
+          "pIn": 3870.4,
+          "tOut": "2026-11-17 15:39:51",
+          "pOut": 3867.62,
+          "pnl": 556
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 2,
+          "tIn": "2026-11-17 15:40:20",
+          "pIn": 3866.25,
+          "tOut": "2026-11-17 15:41:08",
+          "pOut": 3864.44,
+          "pnl": 362
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 2,
+          "tIn": "2026-11-17 15:42:39",
+          "pIn": 3865.25,
+          "tOut": "2026-11-17 15:52:25",
+          "pOut": 3871.06,
+          "pnl": -1162
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 2,
+          "tIn": "2026-11-17 15:52:51",
+          "pIn": 3866.39,
+          "tOut": "2026-11-17 16:00:06",
+          "pOut": 3858.94,
+          "pnl": 1490
+        }
+      ]
+    },
+    "2026-11-16": {
+      "result": "win",
+      "amount": "1448.76",
+      "symbols": "GER40, XAUUSD",
+      "notes": "Ufunded · 31 trades (22 gagnants, 8 perdants)",
+      "savedAt": "2026-11-18T18:45:31.416Z",
+      "source": "ufunded",
+      "trades": [
+        {
+          "sym": "XAUUSD",
+          "dir": "Achat",
+          "lots": 0.2,
+          "tIn": "2026-11-16 00:02:32",
+          "pIn": 3880.47,
+          "tOut": "2026-11-16 00:04:08",
+          "pOut": 3884.01,
+          "pnl": 70.8
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Achat",
+          "lots": 0.3,
+          "tIn": "2026-11-16 00:04:39",
+          "pIn": 3886.4,
+          "tOut": "2026-11-16 00:05:43",
+          "pOut": 3887.86,
+          "pnl": 43.8
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Achat",
+          "lots": 0.3,
+          "tIn": "2026-11-16 00:06:25",
+          "pIn": 3888.13,
+          "tOut": "2026-11-16 00:07:51",
+          "pOut": 3882.94,
+          "pnl": -155.7
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Achat",
+          "lots": 0.3,
+          "tIn": "2026-11-16 00:08:05",
+          "pIn": 3884.79,
+          "tOut": "2026-11-16 00:09:46",
+          "pOut": 3884.95,
+          "pnl": 4.8
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 0.3,
+          "tIn": "2026-11-16 00:10:19",
+          "pIn": 3883.53,
+          "tOut": "2026-11-16 00:15:05",
+          "pOut": 3882.85,
+          "pnl": 20.4
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 0.3,
+          "tIn": "2026-11-16 00:18:47",
+          "pIn": 3879.2,
+          "tOut": "2026-11-16 00:37:05",
+          "pOut": 3888.03,
+          "pnl": -264.9
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 0.34,
+          "tIn": "2026-11-16 00:38:14",
+          "pIn": 3887.03,
+          "tOut": "2026-11-16 00:45:07",
+          "pOut": 3892.68,
+          "pnl": -192.1
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 0.34,
+          "tIn": "2026-11-16 01:10:07",
+          "pIn": 3892.39,
+          "tOut": "2026-11-16 01:31:24",
+          "pOut": 3884.51,
+          "pnl": 267.92
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Achat",
+          "lots": 0.34,
+          "tIn": "2026-11-16 01:32:49",
+          "pIn": 3885.81,
+          "tOut": "2026-11-16 01:46:35",
+          "pOut": 3888.96,
+          "pnl": 107.1
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Achat",
+          "lots": 0.34,
+          "tIn": "2026-11-16 02:01:45",
+          "pIn": 3874.27,
+          "tOut": "2026-11-16 02:03:25",
+          "pOut": 3865.57,
+          "pnl": -295.8
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Achat",
+          "lots": 0.34,
+          "tIn": "2026-11-16 02:03:51",
+          "pIn": 3867.87,
+          "tOut": "2026-11-16 02:08:18",
+          "pOut": 3880.07,
+          "pnl": 414.8
+        },
+        {
+          "sym": "GER40",
+          "dir": "Achat",
+          "lots": 29.7,
+          "tIn": "2026-11-16 09:07:31",
+          "pIn": 26742,
+          "tOut": "2026-11-16 09:12:57",
+          "pOut": 26745,
+          "pnl": 98.14
+        },
+        {
+          "sym": "GER40",
+          "dir": "Achat",
+          "lots": 29.7,
+          "tIn": "2026-11-16 09:14:56",
+          "pIn": 26760.5,
+          "tOut": "2026-11-16 09:15:19",
+          "pOut": 26767.5,
+          "pnl": 228.98
+        },
+        {
+          "sym": "GER40",
+          "dir": "Vente",
+          "lots": 29.7,
+          "tIn": "2026-11-16 09:20:02",
+          "pIn": 26745.5,
+          "tOut": "2026-11-16 09:24:02",
+          "pOut": 26765,
+          "pnl": -638.03
+        },
+        {
+          "sym": "GER40",
+          "dir": "Achat",
+          "lots": 29.7,
+          "tIn": "2026-11-16 09:27:45",
+          "pIn": 26749.5,
+          "tOut": "2026-11-16 09:28:14",
+          "pOut": 26750,
+          "pnl": 16.35
+        },
+        {
+          "sym": "GER40",
+          "dir": "Achat",
+          "lots": 29.7,
+          "tIn": "2026-11-16 09:32:04",
+          "pIn": 26725.5,
+          "tOut": "2026-11-16 09:32:45",
+          "pOut": 26741,
+          "pnl": 507
+        },
+        {
+          "sym": "GER40",
+          "dir": "Vente",
+          "lots": 29.7,
+          "tIn": "2026-11-16 09:47:24",
+          "pIn": 26785.5,
+          "tOut": "2026-11-16 09:50:35",
+          "pOut": 26804.5,
+          "pnl": -622.21
+        },
+        {
+          "sym": "GER40",
+          "dir": "Vente",
+          "lots": 29.7,
+          "tIn": "2026-11-16 09:50:45",
+          "pIn": 26801,
+          "tOut": "2026-11-16 09:55:09",
+          "pOut": 26789.4,
+          "pnl": 379.85
+        },
+        {
+          "sym": "GER40",
+          "dir": "Vente",
+          "lots": 29.7,
+          "tIn": "2026-11-16 09:55:38",
+          "pIn": 26784,
+          "tOut": "2026-11-16 10:00:41",
+          "pOut": 26771.4,
+          "pnl": 412.61
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 0.34,
+          "tIn": "2026-11-16 13:11:04",
+          "pIn": 3868.44,
+          "tOut": "2026-11-16 13:16:22",
+          "pOut": 3871,
+          "pnl": -87.04
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 0.34,
+          "tIn": "2026-11-16 13:32:45",
+          "pIn": 3870.54,
+          "tOut": "2026-11-16 13:33:48",
+          "pOut": 3867.72,
+          "pnl": 95.88
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Achat",
+          "lots": 0.34,
+          "tIn": "2026-11-16 13:36:10",
+          "pIn": 3868.21,
+          "tOut": "2026-11-16 13:36:27",
+          "pOut": 3869.6,
+          "pnl": 47.26
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 0.34,
+          "tIn": "2026-11-16 14:04:47",
+          "pIn": 3873.28,
+          "tOut": "2026-11-16 14:10:48",
+          "pOut": 3869.58,
+          "pnl": 125.8
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 0.34,
+          "tIn": "2026-11-16 14:34:42",
+          "pIn": 3870.72,
+          "tOut": "2026-11-16 14:35:36",
+          "pOut": 3870.63,
+          "pnl": 3.06
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 0.34,
+          "tIn": "2026-11-16 14:36:10",
+          "pIn": 3870,
+          "tOut": "2026-11-16 14:37:04",
+          "pOut": 3869.26,
+          "pnl": 25.16
+        },
+        {
+          "sym": "GER40",
+          "dir": "Vente",
+          "lots": 29.7,
+          "tIn": "2026-11-16 14:46:53",
+          "pIn": 26756.5,
+          "tOut": "2026-11-16 14:50:17",
+          "pOut": 26753.4,
+          "pnl": 101.36
+        },
+        {
+          "sym": "GER40",
+          "dir": "Vente",
+          "lots": 29.7,
+          "tIn": "2026-11-16 14:51:17",
+          "pIn": 26754.1,
+          "tOut": "2026-11-16 14:52:40",
+          "pOut": 26753.9,
+          "pnl": 6.54
+        },
+        {
+          "sym": "GER40",
+          "dir": "Vente",
+          "lots": 29.7,
+          "tIn": "2026-11-16 14:53:12",
+          "pIn": 26751.1,
+          "tOut": "2026-11-16 14:58:08",
+          "pOut": 26740.4,
+          "pnl": 349.88
+        },
+        {
+          "sym": "XAUUSD",
+          "dir": "Vente",
+          "lots": 1.11,
+          "tIn": "2026-11-16 15:04:03",
+          "pIn": 3863.97,
+          "tOut": "2026-11-16 15:10:51",
+          "pOut": 3864.02,
+          "pnl": -5.55
+        },
+        {
+          "sym": "GER40",
+          "dir": "Vente",
+          "lots": 29.7,
+          "tIn": "2026-11-16 15:29:43",
+          "pIn": 26760.1,
+          "tOut": "2026-11-16 15:30:49",
+          "pOut": 26748.4,
+          "pnl": 382.6
+        },
+        {
+          "sym": "GER40",
+          "dir": "Achat",
+          "lots": 29.7,
+          "tIn": "2026-11-16 16:13:26",
+          "pIn": 26667,
+          "tOut": "2026-11-16 16:14:53",
+          "pOut": 26667,
+          "pnl": 0
         }
       ]
     }
