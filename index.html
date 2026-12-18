@@ -2290,9 +2290,12 @@ function accountPnl() {
   if (m && m.ops && m.ops.length) { dep = m.ops.filter(o => o.type === 'DEPOSIT').reduce((a, o) => a + o.amount, 0) - m.ops.filter(o => o.type === 'WITHDRAWAL').reduce((a, o) => a + Math.abs(o.amount), 0); adj = m.ops.filter(o => o.type === 'ADJUSTMENT').reduce((a, o) => a + o.amount, 0); }
   else if (m && m.account === '8448245') { dep = 675000; adj = 3236; }   // relevé du 04/11/2026 importé avant cette version
   else return null;
-  const total = bal - c.initial - dep - adj;
+  // Si le relevé contient déjà le dépôt de création du compte (« Create account »), les dépôts couvrent
+  // toute la taille du compte : le capital de départ ne doit PAS être soustrait une 2e fois.
+  const initial = dep >= c.size - 1 ? 0 : c.initial;
+  const total = bal - initial - dep - adj;
   const journal = allTrades().reduce((a, t) => a + t.pnl, 0);
-  return { total, dep, adj, initial: c.initial, journal, before: total - journal };
+  return { total, dep, adj, initial, journal, before: total - journal };
 }
 function tradeStats(T) {
   const W = T.filter(t => t.pnl > 0), L = T.filter(t => t.pnl < 0);
